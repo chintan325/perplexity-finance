@@ -1,0 +1,16 @@
+rss:
+  - name: CNBC Markets
+    url: https://www.cnbc.com/id/100003114/device/rss/rss.html
+    geo: [US]
+  - name: Reuters Business
+    url: https://feeds.reuters.com/reuters/businessNews
+    geo: [US,EU,APAC]
+  - name: Moneycontrol Markets
+    url: https://www.moneycontrol.com/rss/MCtopnews.xml
+    geo: [IN]
+  - name: LiveMint Markets
+    url: https://www.livemint.com/rss/market
+    geo: [IN]
+  - name: Business Standard Markets
+    url: https://www.business-standard.com/rss/markets-106.rss
+    geo: [IN]
